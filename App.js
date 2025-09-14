@@ -4,7 +4,7 @@ import { StyleSheet, Text, View } from 'react-native';
 export default function App() {
   return (
     <View style={styles.container}>
-      <Text>Baazario App Loading...</Text>
+      <Text>MeatUp App Loading.....</Text>
       <StatusBar style="auto" />
     </View>
   );
