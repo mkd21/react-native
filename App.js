@@ -1,18 +1,21 @@
 import { StatusBar } from 'expo-status-bar';
 import { StyleSheet, Text, View , Button } from 'react-native';
 
+
+import Layout from './components/Layout.js';
+
 export default function App() {
   return (
 
-    <View style={styles.container}>
+    <View style = {{ flex : 1}} >
 
-      <Text>Hey!!, Baazario Team </Text>        
+      {/* <Text>Hey!!, Baazario Team </Text>         */}
       {/* used to display text */}
 
-      {/* <StatusBar style="auto" />  */}
+      <StatusBar style="auto" /> 
       {/* is used to show the status bar which is on top of screen */}
 
-      <View>
+      {/* <View>
         <Text>Another Text</Text>
 
         <View>
@@ -30,10 +33,14 @@ export default function App() {
           <Text style = {styles.textStyle} >Styling done using style object</Text>
         </View>
 
-      </View>
+      </View> */}
 
 
-      <Button title="Click Here for more details.." />
+      {/* <Button title="Click Here for more details.." /> */}
+
+
+
+      <Layout/>
     </View>
   );
 }
